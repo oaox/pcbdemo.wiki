@@ -88,7 +88,7 @@ The text above describes how I document my Kicad projects. For regular documenta
 To support the description the schematics will be included. The schematics can possibly be covered over several sheets. But in this case only one:
 image::github.com/oaox/pcbdemo/doc/html/static/pcbdemo_sch_01.png[The schematics]
 image::static/pcbdemo_sch_01.png["Pcbdemo schematics"]
-
+image::https://user-images.githubusercontent.com/18055791/195985722-8de8b041-dd13-4adf-8374-5c251e7f444e.png[The scematics]
 Usually also the BOM is included. For this project the board outline (B1), a through hole connector (J2) and the three fiducials (FID1-3) where set in the schematic editor to be excluded from bill of metarials.
 
 [small]
